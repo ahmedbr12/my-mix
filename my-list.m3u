@@ -256,7 +256,7 @@ https://live.kwikmotion.com/alaraby1live/alaraby_abr/playlist.m3u8
 https://live.kwikmotion.com/alaraby2live/alaraby2.smil/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://imgur.com/V7I0MVf.png" group-title="General",Roya TV
-https://live.kwikmotion.com/royatvpublic/royatv.smil/royatvpublish/royatv_360p/chunks.m3u8
+https://live.kwikmotion.com/royatvlive/royatv.smil/playlist.m3u8?hdnts=exp=1795755376~acl=/royatvlive/royatv.smil/*~hmac=ed4a1220d24a03b208292dee434d92130ff6aca526036ed9c920d897dff7c6ef
 
 #EXTINF:-1 tvg-logo="https://imgur.com/CfxR8o3.png" group-title="General",Al Jadeed
 http://185.9.2.18/chid_391/mono.m3u8
