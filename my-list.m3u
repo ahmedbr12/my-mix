@@ -252,6 +252,9 @@ http://185.9.2.18/chid_423/index.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/YMqWEe4.png" group-title="News",Al Araby TV
 https://live.kwikmotion.com/alaraby1live/alaraby_abr/playlist.m3u8
 
+#EXTINF:-1 tvg-logo="https://imgur.com/kXPbZv6.png" group-title="News",Roya News
+https://live.kwikmotion.com/royanewslive/royanews.smil/playlist.m3u8?hdnts=exp=1795756600~acl=/royanewslive/royanews.smil/*~hmac=786c3418df76cbb82d876cd1b05fa2a86930f31bdb94e20f7cff79290d025a06
+
 #EXTINF:-1 tvg-logo="https://imgur.com/Gp5mNea.png" group-title="General",Al Araby TV 2
 https://live.kwikmotion.com/alaraby2live/alaraby2.smil/playlist.m3u8
 
