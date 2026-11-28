@@ -354,7 +354,7 @@ https://fast.kwikmotion.com/roya/sport/playlist/kmfast_3.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/EXQB4ZS.png" group-title="Sport",RFC
 https://fast.kwikmotion.com/roya/rfc_live/playlist/kmfast_3.m3u8
 
-#EXTM3U
+#EXTM3U Syria Radio
 #EXTINF:-1 tvg-country="SY" tvg-logo="http://sham.fm/favicon.ico" group-title="Syria Radio",sham fm
 http://66.248.205.220:8400/stream
 #EXTINF:-1 tvg-country="SY" tvg-logo="https://nasaem.fm/wp-content/uploads/2026/01/Logo-N-26.jpg" group-title="Syria Radio",Radio Nasaem 
