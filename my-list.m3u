@@ -397,3 +397,7 @@ http://ormanland.no-ip.info:8200/mp3
 http://149.255.60.194:8008/stream
 #EXTINF:-1 tvg-country="SY" tvg-logo="https://asima.airtime.pro/favicon.ico" group-title="Syria Radio",AlAsemeh Radio
 https://asima.out.airtime.pro/asima_a
+
+#EXTM3U Sharjah Radio
+#EXTINF:-1,Quran Radio From Sharjah
+group-title="Sharjah Radio"https://l3.itworkscdn.net/smcquranlive/quranradiolive/icecast.audio
