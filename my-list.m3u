@@ -355,7 +355,7 @@ https://fast.kwikmotion.com/roya/sport/playlist/kmfast_3.m3u8
 https://fast.kwikmotion.com/roya/rfc_live/playlist/kmfast_3.m3u8
 
 #EXTM3U Syria Radio
-#EXTINF:-1 tvg-country="SY" tvg-logo="http://sham.fm/favicon.ico" group-title="Syria Radio",sham fm
+#EXTINF:-1 group-title="Syria Radio",sham FM
 http://66.248.205.220:8400/stream
 
 #EXTINF:-1 group-title="Syria Radio",Ninar FM
