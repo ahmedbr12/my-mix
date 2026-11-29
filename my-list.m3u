@@ -398,6 +398,40 @@ http://149.255.60.194:8008/stream
 #EXTINF:-1 tvg-country="SY" tvg-logo="https://asima.airtime.pro/favicon.ico" group-title="Syria Radio",AlAsemeh Radio
 https://asima.out.airtime.pro/asima_a
 
+
+#EXTINF:-1 group-title="Syria Radio",Ninar FM
+https://ssl1.surfmusik.de/s.php?s=http://ninarfm.grtvstream.com:8896/stream
+
+#EXTINF:-1 group-title="Syria Radio", Arabesque FM
+https://securestreams7.autopo.st/?uri=http://185.4.87.79:8000/stream.mp3
+
+#EXTINF:-1 group-title="Syria Radio",Farah FM
+https://radio.farah.fm/?type=http
+
+#EXTINF:-1 group-title="Syria Radio",Sada  FM
+http://87.98.221.148:14580/;stream.mp3/stream.mp3
+
+#EXTINF:-1 group-title="Syria Radio",Nojoom FM
+http://185.105.4.53:4423/;stream.mp3
+
+#EXTINF:-1 group-title="Syria Radio",Version FM
+https://versionfm.com/live/stream
+
+#EXTINF:-1 group-title="Syria Radio",Rayan FM
+https://a13.asurahosting.com/listen/r_fm/radio.mp3
+
+#EXTINF:-1 group-title="Syria Radio", Rozana FM
+https://stream.radio.co/sea7ed1c60/listen
+
+#EXTINF:-1 group-title="Tarab Radio",umm-kulthum
+https://sawtelghad.org:8006/;
+
+#EXTINF:-1 group-title="Tarab Radio",fairuz
+https://sawtelghad.org:8008/;
+
+#EXTINF:-1 group-title="Tarab Radio", tarab FM
+https://streamer.mada.ps:8201/tarab
+
 #EXTM3U Emirates Radio
 #EXTINF:-1 tvg-country="AE" tvg-logo="http://www.skynewsarabia.com/apple-touch-icon-72x72.png" group-title="Emirates Radio",Sky Arabia News TV
 http://stream.skynewsarabia.com/hls/sna_720.m3u8
