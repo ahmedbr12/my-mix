@@ -358,6 +358,11 @@ https://fast.kwikmotion.com/roya/sport/playlist/kmfast_3.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/EXQB4ZS.png" group-title="Sport",RFC
 https://fast.kwikmotion.com/roya/rfc_live/playlist/kmfast_3.m3u8
 
+#EXTINF:-1 tvg-logo="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/7382296F-97F6-4450-B77B-8FE331FC04F6/3-1x1.png" group-title="Sport",Tennis Channel 2
+https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/tsljAnY.png" group-title="Sports",Tennis Channel 
+https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8
+
 #EXTM3U Syria Radio
 #EXTINF:-1 group-title="Syria Radio",sham FM
 http://66.248.205.220:8400/stream
