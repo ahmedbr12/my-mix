@@ -438,6 +438,10 @@ https://asima.out.airtime.pro/asima_a
 http://45.63.116.205/hls/stream1.m3u8
 #EXTINF:-1 tvg-country="Jordan" group-title="General Radio",Rotana FM 
 http://45.63.116.205/hls3/stream1.m3u8
+#EXTINF:-1 tvg-country="Jordan" group-title="General Radio",Radio Yaqeen
+http://45.63.116.205/hls4/stream1.m3u8
+#EXTINF:-1 tvg-country="Jordan" group-title="General Radio",Radio Fann 
+http://45.63.116.205/hls2/stream1.m3u8
 
 #EXTM3U Emirates Radio
 #EXTINF:-1 tvg-country="AE" tvg-logo="http://www.skynewsarabia.com/apple-touch-icon-72x72.png" group-title="Emirates Radio",Sky Arabia News TV
