@@ -433,6 +433,12 @@ http://149.255.60.194:8008/stream
 #EXTINF:-1 tvg-country="SY" group-title="Syria Radio",AlAsemeh Radio
 https://asima.out.airtime.pro/asima_a
 
+#EXTM3U General Radio
+#EXTINF:-1 tvg-country="Jordan" group-title="General Radio",Rotana Radio
+http://45.63.116.205/hls/stream1.m3u8
+#EXTINF:-1 tvg-country="Jordan" group-title="General Radio",Rotana FM 
+http://45.63.116.205/hls3/stream1.m3u8
+
 #EXTM3U Emirates Radio
 #EXTINF:-1 tvg-country="AE" tvg-logo="http://www.skynewsarabia.com/apple-touch-icon-72x72.png" group-title="Emirates Radio",Sky Arabia News TV
 http://stream.skynewsarabia.com/hls/sna_720.m3u8
