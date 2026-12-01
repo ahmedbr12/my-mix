@@ -1,0 +1,24 @@
+name: Fetch VPNGate Servers
+
+on:
+  schedule:
+    - cron: '0 */3 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-servers:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download VPNGate List
+        run: curl -s -L "https://vpngate.net" -o servers.csv
+      - name: Save to Repo
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@://github.com"
+          git add servers.csv
+          git commit -m "Update servers list" || exit 0
+          git push
