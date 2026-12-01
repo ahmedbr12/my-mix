@@ -30,10 +30,13 @@ jobs:
             fi
           done
 
-      - name: Commit and push changes
+      - name: Extract Top 5 OVPN Files and Push
         run: |
+          for i in 1 2 3 4 5; do
+            grep -v '^\*' iphone.csv | grep -v '^#' | sed -n "${i}p" | cut -d',' -f15 | tr -d '\r' | base64 -d > "vpn${i}.ovpn"
+          done
           git config --local user.email "action@github.com"
           git config --local user.name "GitHub Action"
-          git add iphone.csv
-          git commit -m "Update iphone.csv" || exit 0
+          git add iphone.csv vpn1.ovpn vpn2.ovpn vpn3.ovpn vpn4.ovpn vpn5.ovpn
+          git commit -m "Update 5 VPN servers" || exit 0
           git push
