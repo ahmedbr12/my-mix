@@ -16,10 +16,7 @@ jobs:
 
       - name: Download VPNGate CSV
         run: |
-          curl -sL -A "Mozilla/5.0 (Windows NT 10.0; Win64; x64)" "https://opengw.net" -o iphone.csv
-          if grep -q -i "html" iphone.csv || [ ! -s iphone.csv ]; then
-            curl -sL -A "Mozilla/5.0 (Windows NT 10.0; Win64; x64)" "http://vpngate.net" -o iphone.csv
-          fi
+          curl -skL -A "Mozilla/5.0" "https://opengw.net" -o iphone.csv || curl -skL -A "Mozilla/5.0" "http://vpngate.net" -o iphone.csv
 
       - name: Commit and push changes
         run: |
