@@ -14,28 +14,21 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Setup Python and Playwright
+      - name: Mirror Clean VPNGate CSV from GitHub
         run: |
-          pip install playwright
-          playwright install chromium
-
-      - name: Fetch VPNGate CSV via Real Browser
-        run: |
-          python3 -c '
-          from playwright.sync_api import sync_playwright
-          with sync_playwright() as p:
-              browser = p.chromium.launch()
-              page = browser.new_page()
-              response = page.goto("http://www.vpngate.net/api/iphone/", timeout=60000)
-              text = response.text()
-              if "vpn_servers" in text:
-                  with open("iphone.csv", "w", encoding="utf-8") as f:
-                      f.write(text)
-                  print("SUCCESS: Saved clean CSV!")
-              else:
-                  print("FAILED: Got HTML instead")
-              browser.close()
-          '
+          SOURCES=(
+            "https://githubusercontent.com"
+            "https://githubusercontent.com"
+            "https://githubusercontent.com"
+          )
+          for src in "${SOURCES[@]}"; do
+            curl -sfL "$src" -o temp.csv || true
+            if grep -q "vpn_servers" temp.csv; then
+              mv temp.csv iphone.csv
+              echo "Successfully mirrored from $src"
+              break
+            fi
+          done
 
       - name: Commit and push changes
         run: |
