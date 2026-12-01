@@ -14,9 +14,21 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Download VPNGate CSV via Proxy
+      - name: Download VPNGate CSV from Mirrors
         run: |
-          curl -skL "https://allorigins.win" -o iphone.csv
+          MIRRORS=(
+            "http://219.100.37"
+            "http://130.158.75"
+            "http://vpngate.net"
+          )
+          for url in "${MIRRORS[@]}"; do
+            curl -skL --connect-timeout 15 "$url" -o temp.csv || true
+            if grep -q "vpn_servers" temp.csv; then
+              mv temp.csv iphone.csv
+              echo "Success from $url"
+              break
+            fi
+          done
 
       - name: Commit and push changes
         run: |
