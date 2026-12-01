@@ -14,9 +14,9 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Download VPNGate CSV
+      - name: Download VPNGate CSV via Proxy
         run: |
-          curl -skL -A "Mozilla/5.0" "https://opengw.net" -o iphone.csv || curl -skL -A "Mozilla/5.0" "http://vpngate.net" -o iphone.csv
+          curl -skL "https://allorigins.win" -o iphone.csv
 
       - name: Commit and push changes
         run: |
